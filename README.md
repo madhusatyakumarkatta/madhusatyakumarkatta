@@ -1,8 +1,3 @@
-<div align="center">
-  
-  ### `madhu` /mʌdhu/
-  
-</div>
 
 <samp>
 <br>
