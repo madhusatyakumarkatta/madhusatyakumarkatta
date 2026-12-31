@@ -1,4 +1,4 @@
-<div align="center">
+<div>
   <img src="./Gemini_Generated_Gif_da7ce31c075d8ab5.gif" alt="Pixel art meditating avatar" width="220" />
 </div>
 chillll matchaa, Enjoy Zindagii!!
